@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+    <nav>
+        <h1>Portfolio</h1>
+        <ul>
+            <li><button class="nav-btn active" data-tab="cv">CV</button></li>
+            <li><button class="nav-btn" data-tab="tableau-synthese">Tableau Synthèse</button></li>
+            <li><button class="nav-btn" data-tab="veille-cyber">Veille Techno CyberSécurité</button></li>
+            <li><button class="nav-btn" data-tab="veille-automatisation">Veille Techno Automatisation</button></li>
+            <li><button class="nav-btn" data-tab="stage1">Stage 1ère Année</button></li>
+            <li><button class="nav-btn" data-tab="stage2">Stage 2ème Année</button></li>
+            <li><button class="nav-btn" data-tab="guide">Guide de Bonne Conduite</button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="cv" class="tab-content active">
+            <h2>CV</h2>
+
+            <div class="cv">
+
+                <header class="cv-entete">
+                    <div class="cv-haut">
+                        <!--
+                            Photo (facultatif) : ajouter photo.jpg à la racine du dépôt,
+                            puis retirer les marques de commentaire autour de la ligne ci-dessous.
+                            <img class="cv-photo" src="photo.jpg" alt="Portrait de Léopold-Marie Papius">
+                        -->
+                        <div>
+                            <p class="cv-nom">Léopold-Marie <span>PAPIUS</span></p>
+                            <p class="cv-titre">Étudiant en BTS SIO option SISR</p>
+                            <p class="cv-presentation">
+                                Je suis en première année de BTS SIO option SISR au lycée Paul Sabatier, à Carcassonne.
+                                J'ai validé une première année de BTS CIEL (Cybersécurité, Informatique &amp; Réseaux) et
+                                réalisé deux stages : scripting et déploiement au Centre Spatial Guyanais (CNES),
+                                puis installation de systèmes de sûreté électronique chez ERYMA.
+                            </p>
+                        </div>
+                    </div>
+
+                    <dl class="cv-faits">
+                        <div>
+                            <dt>Localisation</dt>
+                            <dd>Carcassonne (11)</dd>
+                        </div>
+                        <div>
+                            <dt>Formation en cours</dt>
+                            <dd>BTS SIO option SISR, 2026 – 2028</dd>
+                        </div>
+                        <div>
+                            <dt>Langues</dt>
+                            <dd>Français (maternelle), anglais B2 (non certifié)</dd>
+                        </div>
+                    </dl>
+                </header>
+
+                <div class="cv-colonnes">
+
+                    <section class="cv-colonne">
+                        <h3 class="cv-titre-colonne">Compétences</h3>
+
+                        <div class="cv-carte">
+                            <h4>Systèmes &amp; réseaux</h4>
+                            <p>Linux Debian (ligne de commande), adressage IP, réseaux locaux, déploiement.</p>
+                        </div>
+                        <div class="cv-carte">
+                            <h4>Scripting &amp; développement</h4>
+                            <p>PowerShell (hachage SHA-512), Python, C++, HTML.</p>
+                        </div>
+                        <div class="cv-carte">
+                            <h4>Support &amp; terrain</h4>
+                            <p>Diagnostic, documentation technique, câblage courants faibles, sûreté électronique.</p>
+                        </div>
+                        <div class="cv-carte">
+                            <h4>Logiciels maîtrisés</h4>
+                            <p>Visual Studio, VS Code, PowerShell ISE.</p>
+                        </div>
+                        <div class="cv-carte">
+                            <h4>Savoir-être</h4>
+                            <ul class="cv-puces">
+                                <li>Rigueur et sens du détail</li>
+                                <li>Autonomie dans le travail</li>
+                                <li>Capacité d'analyse</li>
+                                <li>Esprit d'équipe</li>
+                                <li>Faculté d'adaptation</li>
+                                <li>Curiosité technique</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="cv-colonne">
+                        <h3 class="cv-titre-colonne">Expériences</h3>
+
+                        <article class="cv-carte">
+                            <div class="cv-carte-entete">
+                                <span>Mai – juillet 2025</span>
+                                <span class="cv-etiquette">Stage</span>
+                            </div>
+                            <h4>Assistant analyste, sécurité de l'information et contrôle export</h4>
+                            <p class="cv-lieu">Centre Spatial Guyanais (CNES), Kourou</p>
+                            <ul>
+                                <li>Mise en place d'une procédure de restauration « état d'usine » pour les postes de tests Pentest, utilisée par l'équipe après mon départ.</li>
+                                <li>Écriture de scripts PowerShell de contrôle d'intégrité des fichiers (hachage SHA-512), avec génération automatique des empreintes.</li>
+                                <li>Préparation de médias bootables, gestion des partitions et manipulation d'images disque pour le déploiement.</li>
+                                <li>Rédaction de la documentation technique pour assurer la continuité du service après mon départ.</li>
+                            </ul>
+                        </article>
+
+                        <article class="cv-carte">
+                            <div class="cv-carte-entete">
+                                <span>Janvier – février 2023</span>
+                                <span class="cv-etiquette">Stage</span>
+                            </div>
+                            <h4>Technicien en systèmes de sécurité électronique</h4>
+                            <p class="cv-lieu">ERYMA, Toulouse</p>
+                            <ul>
+                                <li>Lecture de schémas d'implantation pour positionner caméras et détecteurs sur site.</li>
+                                <li>Pose de câbles courants faibles et de chemins de câbles, raccordement des périphériques aux centrales.</li>
+                                <li>Paramétrage de centrales d'alarme : zones, sensibilité des caméras, droits des badges.</li>
+                                <li>Diagnostic de pannes en clientèle et remplacement du matériel défectueux.</li>
+                            </ul>
+                        </article>
+
+                        <article class="cv-carte">
+                            <div class="cv-carte-entete">
+                                <span>En cours</span>
+                                <span class="cv-etiquette">Projet personnel</span>
+                            </div>
+                            <h4>Home lab : développement de jeux vidéo et expérimentation</h4>
+                            <ul>
+                                <li>Mise en place d'un environnement personnel pour le développement de jeux vidéo et la programmation générale.</li>
+                                <li>Configuration et maintenance autonome du poste : systèmes, gestion des projets.</li>
+                                <li>Outils utilisés : Visual Studio, Visual Studio Code.</li>
+                            </ul>
+                        </article>
+                    </section>
+
+                    <section class="cv-colonne">
+                        <h3 class="cv-titre-colonne">Parcours</h3>
+
+                        <div class="cv-carte">
+                            <p class="cv-annee">2026 – 2028</p>
+                            <h4>BTS SIO option SISR</h4>
+                            <p class="cv-lieu">Lycée Paul Sabatier, Carcassonne (en cours)</p>
+                        </div>
+                        <div class="cv-carte">
+                            <p class="cv-annee">2023 – 2025</p>
+                            <h4>BTS CIEL</h4>
+                            <p class="cv-lieu">Cybersécurité, Informatique &amp; Réseaux (1<sup>re</sup> année validée)</p>
+                        </div>
+                        <div class="cv-carte">
+                            <p class="cv-annee">2020 – 2023</p>
+                            <h4>Bac Pro SN</h4>
+                            <p class="cv-lieu">Systèmes Numériques, option ARED</p>
+                        </div>
+                        <div class="cv-carte">
+                            <h4>Centres d'intérêt</h4>
+                            <ul class="cv-puces">
+                                <li>Jeux vidéo (développement personnel, home lab)</li>
+                                <li>Musique (guitare)</li>
+                                <li>Lecture (science-fiction, fantasy)</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                </div>
+
+                <footer class="cv-contact">
+                    <div>
+                        <h3>Contact</h3>
+                        <ul>
+                            <li>
+                                <span>E-mail</span>
+                                <a href="mailto:papius.lm27@gmail.com">papius.lm27@gmail.com</a>
+                            </li>
+                            <li>
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/l%C3%A9opold-marie-papius" target="_blank" rel="noopener noreferrer">Léopold-Marie Papius</a>
+                            </li>
+                            <li>
+                                <span>Localisation</span>
+                                Carcassonne (11)
+                            </li>
+                        </ul>
+                    </div>
+                    <a class="bouton" href="CV_Leopold_PAPIUS.pdf" download>Télécharger mon CV (PDF)</a>
+                </footer>
+
+            </div>
+        </section>
+
+        <section id="tableau-synthese" class="tab-content">
+            <h2>Tableau de Synthèse</h2>
+            <!-- Contenu à ajouter en fin de 2ème année -->
+        </section>
+
+        <section id="veille-cyber" class="tab-content">
+            <h2>Veille Technologique CyberSécurité</h2>
+            <p class="intro">Cybersécurité sur les réseaux sociaux : articles récents sur le phishing, le piratage de comptes et les arnaques.</p>
+            <div class="articles" data-theme="cyber"></div>
+        </section>
+
+        <section id="veille-automatisation" class="tab-content">
+            <h2>Veille Technologique Automatisation informatique</h2>
+            <p class="intro">Automatisation informatique : RPA, agents IA, CI/CD et infrastructure as code.</p>
+            <div class="articles" data-theme="automatisation"></div>
+        </section>
+
+        <section id="stage1" class="tab-content">
+            <h2>Stage 1ère Année</h2>
+            <!-- Contenu à ajouter -->
+        </section>
+
+        <section id="stage2" class="tab-content">
+            <h2>Stage 2ème Année</h2>
+            <!-- Contenu à ajouter -->
+        </section>
+
+        <section id="guide" class="tab-content">
+            <h2>Guide de Bonne Conduite</h2>
+
+            <div class="guide">
+
+                <header class="guide-entete">
+                    <p class="guide-meta">Maison des Ligues (M2L) · Version 1.0 · Décembre 2026</p>
+                    <p class="guide-titre">Réseaux sociaux : les bonnes conduites à adopter</p>
+                    <p class="guide-intro">
+                        Ce guide s'adresse à l'ensemble du personnel de la M2L. Il explique comment utiliser les réseaux
+                        sociaux sans mettre en danger vos comptes, vos données, vos collègues ni l'image de la M2L, aussi bien
+                        sur les comptes officiels que sur vos comptes personnels.
+                    </p>
+                    <div class="guide-actions">
+                        <button type="button" class="bouton" onclick="window.print()">Imprimer ou enregistrer en PDF</button>
+                    </div>
+                </header>
+
+                <h3 class="guide-titre-section">Les 5 règles à retenir</h3>
+                <ol class="guide-regles">
+                    <li>
+                        <strong>Réfléchir avant de publier</strong>
+                        Une publication ne disparaît jamais vraiment : une capture d'écran suffit à la conserver.
+                    </li>
+                    <li>
+                        <strong>Séparer le professionnel du personnel</strong>
+                        Un compte de la M2L ne se mélange pas avec un compte personnel.
+                    </li>
+                    <li>
+                        <strong>Protéger ses accès</strong>
+                        Mot de passe unique et long, double authentification, et jamais de code partagé.
+                    </li>
+                    <li>
+                        <strong>Rester courtois et factuel</strong>
+                        Chaque message publié au nom de la M2L engage l'organisation.
+                    </li>
+                    <li>
+                        <strong>Signaler vite</strong>
+                        Au moindre doute (piratage, faux compte, message suspect), prévenez le service informatique.
+                    </li>
+                </ol>
+
+                <h3 class="guide-titre-section">Les bonnes pratiques, thème par thème</h3>
+                <div class="guide-grille">
+
+                    <article class="guide-carte">
+                        <h4>Les comptes officiels de la M2L</h4>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Réserver la publication à quelques personnes désignées par la direction.</li>
+                            <li>Créer chaque compte avec une adresse e-mail professionnelle de la M2L, jamais avec une adresse personnelle.</li>
+                            <li>Activer la double authentification et tenir à jour la liste de ceux qui administrent chaque compte.</li>
+                            <li>Retirer les droits d'accès d'une personne qui quitte la M2L ou change de poste.</li>
+                        </ul>
+                        <p class="guide-label guide-eviter">À éviter</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Envoyer le mot de passe par e-mail ou par message.</li>
+                            <li>Se connecter depuis un ordinateur public ou un Wi-Fi ouvert.</li>
+                            <li>Laisser en ligne un ancien compte qui n'est plus utilisé.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-carte">
+                        <h4>Sécuriser ses comptes</h4>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Choisir un mot de passe long (au moins 12 à 16 caractères), différent pour chaque réseau, avec un gestionnaire de mots de passe.</li>
+                            <li>Activer la double authentification, de préférence avec une application plutôt que par SMS.</li>
+                            <li>Vérifier de temps en temps les appareils connectés et retirer ceux que vous ne reconnaissez pas.</li>
+                            <li>Supprimer les applications tierces reliées à votre compte que vous n'utilisez plus.</li>
+                        </ul>
+                        <p class="guide-label guide-eviter">À éviter</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Réutiliser le mot de passe de votre messagerie professionnelle.</li>
+                            <li>Communiquer un code reçu par SMS, même à un proche ou à un collègue.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-carte">
+                        <h4>Reconnaître les arnaques</h4>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Vérifier l'adresse d'un lien avant de cliquer. En cas de doute, passer par l'application officielle ou taper l'adresse soi-même.</li>
+                            <li>Joindre par un autre moyen (appel, autre messagerie) la personne qui vous demande de l'argent ou un service urgent, même si le message vient du compte d'un collègue.</li>
+                            <li>Se méfier des faux concours et des cartes cadeaux gratuites, très répandus sur Messenger et Facebook en fin d'année.</li>
+                        </ul>
+                        <p class="guide-label guide-eviter">À éviter</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Saisir ses identifiants sur une page ouverte depuis un message.</li>
+                            <li>Répondre à une demande d'argent, de code ou de documents faite sous prétexte d'urgence.</li>
+                            <li>Partager une publication « à ne pas manquer » sans avoir vérifié sa source.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-carte">
+                        <h4>Communiquer au nom de la M2L</h4>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Rester courtois, factuel et respectueux, avec un message clair relu avant publication.</li>
+                            <li>Indiquer la date et la source d'un événement ou d'une information.</li>
+                            <li>Modérer les commentaires : signaler ou masquer les propos injurieux ou haineux.</li>
+                            <li>Transmettre à la direction toute question sensible ou toute polémique.</li>
+                        </ul>
+                        <p class="guide-label guide-eviter">À éviter</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Répondre à chaud à une critique ou à une provocation.</li>
+                            <li>S'exprimer au nom de la M2L depuis un compte personnel sans autorisation.</li>
+                            <li>Annoncer une information non validée (date, tarif, décision).</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-carte">
+                        <h4>Ce que l'on ne publie jamais</h4>
+                        <p class="guide-label guide-eviter">À ne jamais publier</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Les informations internes et confidentielles : contrats, budgets, dossiers, échanges de la direction.</li>
+                            <li>Les données personnelles : coordonnées, adresses ou numéros de téléphone d'agents, de licenciés ou de partenaires.</li>
+                            <li>Les photos et vidéos de personnes sans leur accord. Pour un mineur, l'accord de ses représentants légaux est nécessaire.</li>
+                            <li>Les images, musiques ou textes protégés par le droit d'auteur, sans autorisation.</li>
+                            <li>Les captures d'écran ou photos de locaux qui laissent voir des informations internes (écrans, badges, plans).</li>
+                        </ul>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Vérifier l'arrière-plan d'une photo et désactiver la géolocalisation de l'appareil avant de la publier.</li>
+                            <li>Demander l'accord des personnes visibles et en garder une trace.</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-carte">
+                        <h4>Votre usage personnel</h4>
+                        <p class="guide-label guide-faire">À faire</p>
+                        <ul class="guide-liste guide-liste-faire">
+                            <li>Régler son profil en privé ou restreint, et vérifier les identifications et la géolocalisation.</li>
+                            <li>Préciser, si vous évoquez votre métier, que vos propos n'engagent que vous.</li>
+                            <li>Demander l'accord de vos collègues avant de les identifier ou de parler d'eux.</li>
+                        </ul>
+                        <p class="guide-label guide-eviter">À éviter</p>
+                        <ul class="guide-liste guide-liste-eviter">
+                            <li>Ouvrir un compte personnel avec son adresse e-mail professionnelle.</li>
+                            <li>Critiquer publiquement la M2L, ses partenaires ou ses collègues.</li>
+                            <li>Publier quoi que ce soit sur le fonctionnement interne de la M2L.</li>
+                        </ul>
+                    </article>
+
+                </div>
+
+                <h3 class="guide-titre-section">En cas de problème : les bons réflexes</h3>
+                <p class="guide-chapo">Compte piraté, faux compte à votre nom, message suspect : agissez vite et dans cet ordre.</p>
+                <ol class="guide-etapes">
+                    <li>
+                        <strong>Reprendre la main</strong>
+                        Utilisez la fonction « mot de passe oublié » depuis l'application ou le site officiel, jamais depuis un lien reçu par message.
+                    </li>
+                    <li>
+                        <strong>Verrouiller le compte</strong>
+                        Changez le mot de passe, activez la double authentification et fermez toutes les sessions ouvertes.
+                    </li>
+                    <li>
+                        <strong>Prévenir</strong>
+                        Informez tout de suite le service informatique et votre responsable. Dites à vos contacts de ne pas cliquer sur les messages reçus de votre compte.
+                    </li>
+                    <li>
+                        <strong>Conserver les preuves</strong>
+                        Faites des captures d'écran des messages, des publications suspectes et des alertes avant de supprimer quoi que ce soit.
+                    </li>
+                    <li>
+                        <strong>Signaler</strong>
+                        Signalez le piratage ou le faux compte au réseau social, puis sur Cybermalveillance.gouv.fr. Un contenu illicite se signale sur Pharos (internet-signalement.gouv.fr).
+                    </li>
+                    <li>
+                        <strong>Porter plainte si nécessaire</strong>
+                        En cas de vol d'argent ou de données, ou d'usurpation d'identité (un délit en France), déposez plainte avec vos preuves. Ne payez jamais pour récupérer un compte.
+                    </li>
+                </ol>
+
+                <div class="guide-bas">
+                    <section class="guide-carte">
+                        <h4>Checklist avant de publier</h4>
+                        <ul class="guide-checklist">
+                            <li>Le message est-il vrai, utile et validé par la personne responsable ?</li>
+                            <li>Ai-je l'accord des personnes visibles ou citées (et de leurs représentants légaux pour un mineur) ?</li>
+                            <li>Le texte, l'image ou l'arrière-plan contiennent-ils une information interne, confidentielle ou personnelle ?</li>
+                            <li>Les images, musiques et textes sont-ils libres de droits ou autorisés ?</li>
+                            <li>Les liens mènent-ils bien vers des sites officiels ?</li>
+                            <li>Le ton est-il courtois et le message relu, sans faute ?</li>
+                            <li>Suis-je connecté au bon compte, celui de la M2L ou le mien ?</li>
+                            <li>Pourrais-je assumer cette publication dans plusieurs années ?</li>
+                        </ul>
+                    </section>
+
+                    <section class="guide-carte">
+                        <h4>Pour aller plus loin</h4>
+                        <ul class="guide-ressources">
+                            <li><a href="https://www.cybermalveillance.gouv.fr/" target="_blank" rel="noopener noreferrer">Cybermalveillance.gouv.fr</a> : assistance aux victimes et conseils de prévention</li>
+                            <li><a href="https://www.cnil.fr/fr/5-conseils-pour-proteger-ma-vie-privee-sur-les-reseaux-sociaux" target="_blank" rel="noopener noreferrer">CNIL : 5 conseils pour protéger sa vie privée sur les réseaux sociaux</a></li>
+                            <li><a href="https://www.cnil.fr/fr/configurer-ses-outils" target="_blank" rel="noopener noreferrer">CNIL : configurer ses outils</a>, des fiches réseau par réseau</li>
+                            <li><a href="https://www.internet-signalement.gouv.fr/" target="_blank" rel="noopener noreferrer">Internet-signalement.gouv.fr</a> (Pharos) : signaler un contenu illicite</li>
+                        </ul>
+                        <p class="guide-note">Ce guide est révisé régulièrement à partir de la veille technologique sur la cybersécurité des réseaux sociaux (onglet « Veille Techno CyberSécurité »).</p>
+                    </section>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="articles.js?v=4"></script>
+    <script src="main.js?v=4"></script>
+</body>
+</html>
