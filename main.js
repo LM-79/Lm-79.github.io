@@ -92,7 +92,8 @@ function afficherArticles(conteneur) {
     });
 
     // Chaque mois possède sa propre colonne, tout en conservant les cartes d'articles.
-    Object.keys(parMois).sort().forEach(function (mois) {
+    // Tri décroissant : le mois le plus récent à gauche (décembre, novembre, octobre...).
+    Object.keys(parMois).sort().reverse().forEach(function (mois) {
         const colonne = document.createElement("section");
         colonne.className = "mois-colonne";
 

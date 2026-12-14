@@ -83,16 +83,37 @@ h2 {
 }
 
 /* ---------- Articles ---------- */
-/* Les mois sont côte à côte ; les cartes gardent leur présentation d'origine. */
+/* Les mois sont sur une seule ligne qui défile horizontalement,
+   du plus récent (à gauche) au plus ancien (à droite). */
 .articles {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
     gap: 24px;
-    align-items: start;
+    align-items: flex-start;
+    overflow-x: auto;
+    padding-bottom: 14px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: #94a3b8 #e2e8f0;
+}
+
+.articles::-webkit-scrollbar {
+    height: 10px;
+}
+
+.articles::-webkit-scrollbar-track {
+    background: #e2e8f0;
+    border-radius: 999px;
+}
+
+.articles::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 999px;
 }
 
 .mois-colonne {
+    flex: 0 0 400px;
     min-width: 0;
+    scroll-snap-align: start;
 }
 
 .mois-colonne .mois {
@@ -162,16 +183,10 @@ h2 {
     color: #64748b;
 }
 
-/* Sur les écrans plus étroits, on repasse sur une colonne pour garder les cartes lisibles. */
-@media (max-width: 1200px) {
-    .articles {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
+/* Sur mobile, chaque mois prend presque toute la largeur : on glisse d'un mois à l'autre. */
 @media (max-width: 760px) {
-    .articles {
-        grid-template-columns: 1fr;
+    .mois-colonne {
+        flex-basis: 85%;
     }
 }
 
